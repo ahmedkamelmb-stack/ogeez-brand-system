@@ -1,0 +1,12 @@
+{
+  "$schema": "https://tokens.studio/schemas/tokens.json",
+  "context": {
+    "house": { "bg": "#FAF7F2", "fg": "#0A0A0A", "emphasis": "#0A0A0A", "accent": "#5A6B4A" },
+    "houseDark": { "bg": "#0A0A0A", "fg": "#FAF7F2", "emphasis": "#FAF7F2", "accent": "#5A6B4A" },
+    "film": { "bg": "#000000", "fg": "#FFFFFF", "emphasis": "#FFFFFF", "accent": "#FFFFFF" },
+    "oncameraCorporate": { "bg": "#F5F1EA", "fg": "#000000", "emphasis": "#000000", "accent": "#7A6A55" },
+    "oncameraConsumer": { "bg": "#FFFFFF", "fg": "#000000", "emphasis": "#FF3D2E", "accent": "#FFD500" },
+    "oncameraHeritage": { "bg": "#D4B890", "fg": "#1A1410", "emphasis": "#7A1F1F", "accent": "#C28D34" },
+    "housePrint": { "bg": "#FAF7F2", "fg": "#0A0A0A", "emphasis": "#0A0A0A", "accent": "#5A6B4A" }
+  }
+}

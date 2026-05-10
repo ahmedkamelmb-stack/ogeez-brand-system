@@ -1,0 +1,181 @@
+{
+  "_doc": "OGeez Brand System — Primitive tokens. Original Electric Green / Ultramarine / Epink restored. Substrate carries the work; signals are deployed sparingly per palette-rules.md.",
+  "_version": "1.0.0",
+  "_updated": "2026-05-10",
+
+  "color": {
+    "signal": {
+      "_doc": "The three signals. One per artifact in `house` context. Non-negotiable hex values.",
+      "electric-green":       { "value": "#33EB05", "role": "primary signal — the studio's voltage" },
+      "electric-ultramarine": { "value": "#3349EB", "role": "secondary signal — heritage / craft register" },
+      "epink":                { "value": "#E602BB", "role": "refusal / category-disruption — fixed in mouth tooth" }
+    },
+    "substrate": {
+      "_doc": "Carries the work. Most of every page is substrate.",
+      "paper":  { "value": "#FAF7F2", "role": "default house background" },
+      "ink":    { "value": "#0A0A0A", "role": "default body and headline" },
+      "stone":  { "value": "#B8B0A8", "role": "muted warm neutral" },
+      "slate":  { "value": "#4A4842", "role": "deep cool neutral" },
+      "cream":  { "value": "#F5F1EA", "role": "surface variation, lifted panels" },
+      "void":   { "value": "#000000", "role": "reserved for film context" },
+      "white":  { "value": "#FFFFFF", "role": "reserved — pure white only inside mouth (teeth)" }
+    },
+    "mouth-library": {
+      "_doc": "12 lip colors × 5 treatments × 6 states = 360 variants. Sparingly deployed.",
+      "green":   "#33EB05",
+      "black":   "#000000",
+      "orange":  "#F59A1F",
+      "epink":   "#E602BB",
+      "mint":    "#28D9A8",
+      "skyblue": "#1FBDFF",
+      "olive":   "#C4B560",
+      "blue":    "#3349EB",
+      "yellow":  "#FFD500",
+      "coral":   "#F5BEB7",
+      "cream":   "#E8D6A0",
+      "grey":    "#BFBFBF"
+    },
+    "mouth-fixed": {
+      "_doc": "NEVER change with lip color.",
+      "tooth-magenta": "#E602BB",
+      "tongue-red":    "#E33A1F",
+      "void-black":    "#000000",
+      "teeth-white":   "#FFFFFF"
+    },
+    "oncamera-corporate": {
+      "base":        "#000000",
+      "accent":      "#7A6A55",
+      "neutral-lt":  "#F5F1EA",
+      "neutral-dk":  "#1F1B17"
+    },
+    "oncamera-consumer": {
+      "primary":   "#FF3D2E",
+      "secondary": "#FFD500",
+      "tertiary":  "#1FBDFF",
+      "accent":    "#28D9A8"
+    },
+    "oncamera-heritage": {
+      "sand":     "#D4B890",
+      "ochre":    "#C28D34",
+      "deep-red": "#7A1F1F",
+      "olive":    "#6B6B3A",
+      "ink":      "#1A1410"
+    }
+  },
+
+  "typography": {
+    "family": {
+      "latin":           "Modern Era, system-ui, -apple-system, Segoe UI, Roboto, sans-serif",
+      "latin-mono":      "Modern Era Mono, SF Mono, Menlo, Consolas, monospace",
+      "arabic":          "Neue Frutiger Arabic, IBM Plex Sans Arabic, Tahoma, Geeza Pro, Arial, sans-serif",
+      "arabic-display":  "Neue Frutiger Arabic, IBM Plex Sans Arabic, Tahoma, Geeza Pro, Arial, sans-serif"
+    },
+    "size": {
+      "display":  "88px",
+      "h1":       "60px",
+      "h2":       "40px",
+      "h3":       "28px",
+      "body-lg":  "20px",
+      "body":     "16px",
+      "caption":  "13px",
+      "micro":    "11px"
+    },
+    "line-height": {
+      "latin-tight":   1.0,
+      "latin-snug":    1.15,
+      "latin-normal":  1.45,
+      "latin-loose":   1.7,
+      "arabic-tight":  1.2,
+      "arabic-snug":   1.4,
+      "arabic-normal": 1.7,
+      "arabic-loose":  1.9
+    },
+    "weight": {
+      "light":      300,
+      "regular":    400,
+      "medium":     500,
+      "bold":       700,
+      "extrabold":  800,
+      "black":      900
+    },
+    "tracking": {
+      "caps":     "0.02em",
+      "tight":    "-0.01em",
+      "display":  "-0.02em"
+    }
+  },
+
+  "spacing": {
+    "0":  "0",
+    "1":  "4px",
+    "2":  "8px",
+    "3":  "12px",
+    "4":  "16px",
+    "6":  "24px",
+    "8":  "32px",
+    "12": "48px",
+    "16": "64px",
+    "24": "96px",
+    "32": "128px",
+    "48": "192px"
+  },
+
+  "slide": {
+    "edge-margin":   "96px",
+    "footer-margin": "48px",
+    "grid-cols":     12,
+    "gutter":        "24px"
+  },
+
+  "vertical": {
+    "edge-margin":  "48px",
+    "safe-top":     "220px",
+    "safe-bottom":  "320px"
+  },
+
+  "motion": {
+    "duration": {
+      "instant":   "80ms",
+      "quick":     "200ms",
+      "default":   "320ms",
+      "emphasis":  "640ms",
+      "cinematic": "1200ms",
+      "pull-back": "1600ms"
+    },
+    "easing": {
+      "pull":   "cubic-bezier(0.4, 0.0, 0.2, 1.0)",
+      "hold":   "cubic-bezier(0.2, 0.0, 0.0, 1.0)",
+      "lift":   "cubic-bezier(0.7, 0.0, 0.3, 1.0)",
+      "linear": "linear"
+    },
+    "logo-sting": {
+      "festival":     "4000ms",
+      "theatrical":   "8000ms",
+      "streaming":    "3000ms",
+      "social-trim":  "1200ms"
+    }
+  },
+
+  "radius": {
+    "none":    "0",
+    "sm":      "2px",
+    "md":      "4px",
+    "lg":      "8px",
+    "bubble":  "12px",
+    "pill":    "999px"
+  },
+
+  "border": {
+    "thin":      "1px solid",
+    "bold":      "2px solid",
+    "wordmark":  "3px solid"
+  },
+
+  "accessibility": {
+    "min-contrast-large":   3,
+    "min-contrast-body":    4.5,
+    "focus-ring-width":     "2px",
+    "focus-offset":         "2px",
+    "touch-min":            "44px"
+  }
+}

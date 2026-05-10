@@ -1,0 +1,23 @@
+{
+  "$schema": "https://tokens.studio/schemas/tokens.json",
+  "duration": {
+    "instant": { "value": "80ms", "type": "duration" },
+    "quick": { "value": "200ms", "type": "duration" },
+    "default": { "value": "320ms", "type": "duration" },
+    "emphasis": { "value": "640ms", "type": "duration" },
+    "cinematic": { "value": "1200ms", "type": "duration" },
+    "pullBack": { "value": "1600ms", "type": "duration" }
+  },
+  "easing": {
+    "shout": { "value": "cubic-bezier(0.2, 0.0, 0.0, 1.0)", "type": "cubicBezier" },
+    "bite": { "value": "cubic-bezier(0.7, 0.0, 0.3, 1.0)", "type": "cubicBezier" },
+    "pull": { "value": "cubic-bezier(0.4, 0.0, 0.2, 1.0)", "type": "cubicBezier" }
+  },
+  "sting": {
+    "festival": { "value": "4000ms", "type": "duration" },
+    "theatrical": { "value": "8000ms", "type": "duration" },
+    "streaming": { "value": "3000ms", "type": "duration" },
+    "socialTrim": { "value": "1200ms", "type": "duration" }
+  }
+}
+

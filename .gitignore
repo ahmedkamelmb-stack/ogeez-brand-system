@@ -1,0 +1,29 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Node
+node_modules/
+npm-debug.log
+package-lock.json
+
+# Build output
+dist/
+build/
+*.log
+
+# Sensitive
+.env
+.env.local
+
+# Local-only files (assets brought in by hand)
+# Keep these in the repo — they're the whole point — but ignore stray binaries
+*.zip
+*.tar
+*.rar
+
+# Mood references (if user prefers to fetch via download.ps1 instead of committing PNGs)
+# Comment this out if you want the mood plates committed:
+# 04-imagery/mood-references/*.png

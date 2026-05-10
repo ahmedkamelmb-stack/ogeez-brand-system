@@ -1,0 +1,25 @@
+{
+  "$schema": "https://tokens.studio/schemas/tokens.json",
+  "color": {
+    "bg": { "value": "{color.paper}", "type": "color" },
+    "fg": { "value": "{color.ink}", "type": "color" },
+    "fgMuted": { "value": "{color.neutralCool}", "type": "color" },
+    "fgSubtle": { "value": "{color.neutralWarm}", "type": "color" },
+    "emphasis": { "value": "{color.ink}", "type": "color" },
+    "accent": { "value": "{color.signal}", "type": "color" },
+    "secondary": { "value": "{color.neutralCool}", "type": "color" },
+    "border": { "value": "{color.neutralWarm}", "type": "color" },
+    "borderBold": { "value": "{color.ink}", "type": "color" },
+    "refuseColor": { "value": "{color.refuse}", "type": "color" }
+  },
+  "fontSize": {
+    "display": { "value": "88px", "type": "fontSizes" },
+    "h1": { "value": "60px", "type": "fontSizes" },
+    "body": { "value": "16px", "type": "fontSizes" },
+    "caption": { "value": "13px", "type": "fontSizes" }
+  },
+  "lineHeight": {
+    "latinNormal": { "value": "1.45", "type": "lineHeights" },
+    "arabicNormal": { "value": "1.7", "type": "lineHeights" }
+  }
+}

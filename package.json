@@ -1,0 +1,41 @@
+{
+  "name": "ogeez-brand-system",
+  "version": "1.0.0",
+  "description": "OGeez Brand System — manifesto, tokens, typography, grid, motion, components, deck layouts, Claude Design handoff. The clean cut. Original Electric Green / Ultramarine / Epink palette restored; restraint posture lives in deployment rules.",
+  "main": "01-tokens/tokens.js",
+  "files": [
+    "00-spine",
+    "01-tokens",
+    "02-typography",
+    "03-grid-and-layout",
+    "04-imagery",
+    "05-motion",
+    "06-components",
+    "07-deck-layouts",
+    "08-claude-design-handoff",
+    "09-generated",
+    "assets",
+    "BRIEF.md",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE.md"
+  ],
+  "keywords": [
+    "ogeez",
+    "brand-system",
+    "design-system",
+    "design-tokens",
+    "bilingual",
+    "arabic",
+    "claude-design",
+    "tokens",
+    "deck-layouts",
+    "motion-system"
+  ],
+  "author": "OGeez Studios",
+  "license": "Proprietary — see LICENSE.md",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ahmedkamelmb-stack/ogeezv3.git"
+  }
+}

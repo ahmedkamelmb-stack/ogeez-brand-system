@@ -1,0 +1,437 @@
+/*
+ * OGeez Brand System — Design Tokens (CSS Variables)
+ * v1.0.0 · 2026-05-10 · Original palette restored, restraint deployment ruled
+ *
+ * Three-layer token model:
+ *   1. PRIMITIVES — raw values (hex, px, ms). NEVER referenced directly in components.
+ *   2. SEMANTIC — what components reference (--color-bg, --motion-default, etc.)
+ *   3. CONTEXT-SCOPED — semantic resolves to context-specific primitives via [data-context].
+ *
+ * Default context: house.
+ *
+ * THE LOAD-BEARING DEPLOYMENT RULE:
+ *   One signal per artifact in `house` context. The substrate (paper + ink + neutrals)
+ *   carries the rest. See `palette-rules.md` for the full doctrine.
+ */
+
+:root {
+
+  /* ════════════════════════════════════════════════════════════════════ */
+  /* LAYER 1 — PRIMITIVES                                                 */
+  /* ════════════════════════════════════════════════════════════════════ */
+
+  /* — The three signals (RESTORED) ————————————————————————————————————— */
+  /* Used SPARINGLY. One per artifact in `house` context.                   */
+  --color-primitive-electric-green:        #33EB05;
+  --color-primitive-electric-ultramarine:  #3349EB;
+  --color-primitive-epink:                 #E602BB;
+
+  /* — Substrate (carries the work) ————————————————————————————————————— */
+  --color-primitive-paper:        #FAF7F2;  /* warm paper-white, NOT pure white */
+  --color-primitive-ink:          #0A0A0A;  /* near-black ink, NOT pure black */
+  --color-primitive-stone:        #B8B0A8;  /* muted warm neutral */
+  --color-primitive-slate:        #4A4842;  /* deep cool neutral */
+  --color-primitive-cream:        #F5F1EA;  /* surface variation, lifted panels */
+  --color-primitive-void:         #000000;  /* reserved for film context */
+  --color-primitive-white:        #FFFFFF;  /* reserved — pure white only inside mouth (teeth) */
+
+  /* — Mouth library (technical asset, full V2 spec preserved) ——————————— */
+  /* Used by parametric mouth SVG. Sparingly. Never as headline. */
+  --color-primitive-mouth-green:    #33EB05;
+  --color-primitive-mouth-black:    #000000;
+  --color-primitive-mouth-orange:   #F59A1F;
+  --color-primitive-mouth-epink:    #E602BB;
+  --color-primitive-mouth-mint:     #28D9A8;
+  --color-primitive-mouth-skyblue:  #1FBDFF;
+  --color-primitive-mouth-olive:    #C4B560;
+  --color-primitive-mouth-blue:     #3349EB;
+  --color-primitive-mouth-yellow:   #FFD500;
+  --color-primitive-mouth-coral:    #F5BEB7;
+  --color-primitive-mouth-cream:    #E8D6A0;
+  --color-primitive-mouth-grey:     #BFBFBF;
+
+  /* — Fixed mouth accents (NEVER change with lip color) ——————————————— */
+  --color-primitive-tooth-magenta:  #E602BB;
+  --color-primitive-tongue-red:     #E33A1F;
+  --color-primitive-void-black:     #000000;
+  --color-primitive-teeth-white:    #FFFFFF;
+
+  /* — On-camera CORPORATE tier (separate from house) ——————————————————— */
+  --color-primitive-oc-corp-base:        #000000;
+  --color-primitive-oc-corp-accent:      #7A6A55;
+  --color-primitive-oc-corp-neutral-lt:  #F5F1EA;
+  --color-primitive-oc-corp-neutral-dk:  #1F1B17;
+
+  /* — On-camera CONSUMER tier (defaults; substitute per client) ————————— */
+  --color-primitive-oc-cons-primary:    #FF3D2E;
+  --color-primitive-oc-cons-secondary:  #FFD500;
+  --color-primitive-oc-cons-tertiary:   #1FBDFF;
+  --color-primitive-oc-cons-accent:     #28D9A8;
+
+  /* — On-camera HERITAGE tier (earth tones) ————————————————————————————— */
+  --color-primitive-oc-her-sand:      #D4B890;
+  --color-primitive-oc-her-ochre:     #C28D34;
+  --color-primitive-oc-her-deep-red:  #7A1F1F;
+  --color-primitive-oc-her-olive:     #6B6B3A;
+  --color-primitive-oc-her-ink:       #1A1410;
+
+  /* ════════════════════════════════════════════════════════════════════ */
+  /* TYPOGRAPHY                                                           */
+  /* ════════════════════════════════════════════════════════════════════ */
+
+  --font-latin:         "Modern Era", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-latin-mono:    "Modern Era Mono", "SF Mono", Menlo, Consolas, monospace;
+  --font-arabic:        "Neue Frutiger Arabic", "IBM Plex Sans Arabic", Tahoma, "Geeza Pro", Arial, sans-serif;
+  --font-arabic-display:"Neue Frutiger Arabic", "IBM Plex Sans Arabic", Tahoma, "Geeza Pro", Arial, sans-serif;
+
+  --font-size-display:  88px;
+  --font-size-h1:       60px;
+  --font-size-h2:       40px;
+  --font-size-h3:       28px;
+  --font-size-body-lg:  20px;
+  --font-size-body:     16px;
+  --font-size-caption:  13px;
+  --font-size-micro:    11px;
+
+  --line-height-latin-tight:    1.0;
+  --line-height-latin-snug:     1.15;
+  --line-height-latin-normal:   1.45;
+  --line-height-latin-loose:    1.7;
+  --line-height-arabic-tight:   1.2;
+  --line-height-arabic-snug:    1.4;
+  --line-height-arabic-normal:  1.7;
+  --line-height-arabic-loose:   1.9;
+
+  --font-weight-light:      300;
+  --font-weight-regular:    400;
+  --font-weight-medium:     500;
+  --font-weight-bold:       700;
+  --font-weight-extrabold:  800;
+  --font-weight-black:      900;
+
+  --tracking-caps:    0.02em;
+  --tracking-tight:   -0.01em;
+  --tracking-display: -0.02em;
+
+  /* ════════════════════════════════════════════════════════════════════ */
+  /* SPACING (8pt baseline)                                               */
+  /* ════════════════════════════════════════════════════════════════════ */
+
+  --space-0:   0;
+  --space-1:   4px;
+  --space-2:   8px;
+  --space-3:   12px;
+  --space-4:   16px;
+  --space-6:   24px;
+  --space-8:   32px;
+  --space-12:  48px;
+  --space-16:  64px;
+  --space-24:  96px;
+  --space-32:  128px;
+  --space-48:  192px;
+
+  /* Slide rhythm — generous margins, looks expensive */
+  --slide-edge-margin:    96px;
+  --slide-footer-margin:  48px;
+  --slide-grid-cols:      12;
+  --slide-gutter:         24px;
+
+  /* Vertical rhythm — 9:16 social */
+  --vertical-edge-margin:  48px;
+  --vertical-safe-top:     220px;
+  --vertical-safe-bottom:  320px;
+
+  /* ════════════════════════════════════════════════════════════════════ */
+  /* MOTION — first-class, held & observational                           */
+  /* Timings derived from cinema craft (24fps base)                       */
+  /* ════════════════════════════════════════════════════════════════════ */
+
+  --motion-duration-instant:    80ms;
+  --motion-duration-quick:      200ms;
+  --motion-duration-default:    320ms;
+  --motion-duration-emphasis:   640ms;
+  --motion-duration-cinematic:  1200ms;
+  --motion-duration-pull-back:  1600ms;
+
+  --motion-ease-pull:   cubic-bezier(0.4, 0.0, 0.2, 1.0);
+  --motion-ease-hold:   cubic-bezier(0.2, 0.0, 0.0, 1.0);
+  --motion-ease-lift:   cubic-bezier(0.7, 0.0, 0.3, 1.0);
+  --motion-ease-linear: linear;
+
+  /* Logo sting durations */
+  --motion-logo-festival:    4000ms;
+  --motion-logo-theatrical:  8000ms;
+  --motion-logo-streaming:   3000ms;
+  --motion-logo-social-trim: 1200ms;
+
+  /* Mouth state-machine timings */
+  --motion-mouth-shout:    320ms;
+  --motion-mouth-bite:     640ms;
+  --motion-mouth-cycle:    1200ms;
+  --motion-mouth-bleed:    1200ms;
+  --motion-mouth-trail:    640ms;
+
+  /* Slide transitions */
+  --motion-transition-pull-back: 1200ms;
+  --motion-transition-match-cut: 80ms;
+  --motion-transition-bleed-in:  640ms;
+
+  /* ════════════════════════════════════════════════════════════════════ */
+  /* RADII / BORDERS                                                      */
+  /* ════════════════════════════════════════════════════════════════════ */
+
+  --radius-none:    0;
+  --radius-sm:      2px;
+  --radius-md:      4px;
+  --radius-lg:      8px;
+  --radius-bubble:  12px;
+  --radius-pill:    999px;
+
+  --border-thin:    1px solid;
+  --border-bold:    2px solid;
+  --border-wordmark: 3px solid;
+
+  /* No global box-shadows. Drop shadow lives only inside the master logo asset. */
+
+  /* ════════════════════════════════════════════════════════════════════ */
+  /* TEXTURE — opt-in only, never default                                 */
+  /* ════════════════════════════════════════════════════════════════════ */
+
+  --texture-grain-fine:    url("../assets/textures/grain-fine.png");
+  --texture-grain-coarse:  url("../assets/textures/grain-coarse.png");
+  --texture-paper:         url("../assets/textures/paper-fiber.png");
+
+  --texture-opacity-subtle:  0.06;
+  --texture-opacity-default: 0.12;
+
+  --texture-blend-default: multiply;
+  --texture-blend-overlay: overlay;
+
+  /* ════════════════════════════════════════════════════════════════════ */
+  /* ACCESSIBILITY                                                        */
+  /* ════════════════════════════════════════════════════════════════════ */
+
+  --a11y-min-contrast-large: 3;
+  --a11y-min-contrast-body:  4.5;
+  --a11y-focus-ring: 2px solid var(--color-primitive-ink);
+  --a11y-focus-offset: 2px;
+  --a11y-touch-min: 44px;
+
+  /* ════════════════════════════════════════════════════════════════════ */
+  /* MOUTH PARAMETRICS (component-level CSS hooks)                        */
+  /* ════════════════════════════════════════════════════════════════════ */
+
+  --mouth-lip:                var(--color-primitive-mouth-black);
+  --mouth-shadow-color:       transparent;
+  --mouth-shadow-offset-x:    0;
+  --mouth-shadow-offset-y:    0;
+  --mouth-trail-color:        transparent;
+  --mouth-trail-distance:     0;
+}
+
+/* ════════════════════════════════════════════════════════════════════════ */
+/* LAYER 2 — SEMANTIC TOKENS (defaults; overridden by [data-context])       */
+/* ════════════════════════════════════════════════════════════════════════ */
+
+:root {
+  --color-bg:           var(--color-primitive-paper);
+  --color-bg-subtle:    var(--color-primitive-cream);
+  --color-bg-emphasis:  var(--color-primitive-ink);
+  --color-fg:           var(--color-primitive-ink);
+  --color-fg-muted:     var(--color-primitive-slate);
+  --color-fg-subtle:    var(--color-primitive-stone);
+
+  /* The ONE signal slot. Use deliberately. Default to Electric Green. */
+  --color-signal:       var(--color-primitive-electric-green);
+
+  /* Auxiliary accents — restraint defaults; override per artifact when justified */
+  --color-emphasis:     var(--color-primitive-ink);
+  --color-secondary:    var(--color-primitive-slate);
+  --color-border:       var(--color-primitive-stone);
+  --color-border-bold:  var(--color-primitive-ink);
+
+  /* Data-viz: signal-anchored 5-color sequence (use only when categories map) */
+  --chart-1: var(--color-primitive-electric-green);
+  --chart-2: var(--color-primitive-electric-ultramarine);
+  --chart-3: var(--color-primitive-slate);
+  --chart-4: var(--color-primitive-stone);
+  --chart-5: var(--color-primitive-epink);
+
+  /* Active grain (default OFF — opt-in only) */
+  --texture-active:        none;
+  --texture-active-opacity: 0;
+}
+
+/* ════════════════════════════════════════════════════════════════════════ */
+/* LAYER 3 — CONTEXT OVERLAYS                                               */
+/* ════════════════════════════════════════════════════════════════════════ */
+
+[data-context="house"] {
+  --color-bg:          var(--color-primitive-paper);
+  --color-fg:          var(--color-primitive-ink);
+  --color-emphasis:    var(--color-primitive-ink);
+  --color-signal:      var(--color-primitive-electric-green);
+  --color-secondary:   var(--color-primitive-slate);
+  --texture-active:    none;
+}
+
+[data-context="house-dark"] {
+  --color-bg:          var(--color-primitive-ink);
+  --color-fg:          var(--color-primitive-paper);
+  --color-emphasis:    var(--color-primitive-paper);
+  --color-signal:      var(--color-primitive-electric-green);
+  --color-secondary:   var(--color-primitive-stone);
+  --color-border:      #2A2A2A;
+  --color-border-bold: var(--color-primitive-paper);
+  --color-fg-muted:    var(--color-primitive-stone);
+  --color-fg-subtle:   var(--color-primitive-slate);
+  --texture-active:    none;
+}
+
+[data-context="film"] {
+  /* OGeez Presents surface — austere, festival-grade. Per-film accent. */
+  --color-bg:           var(--color-primitive-void);
+  --color-fg:           var(--color-primitive-teeth-white);
+  --color-emphasis:     var(--color-primitive-teeth-white);
+  --color-signal:       var(--color-primitive-teeth-white);  /* default white; override per film */
+  --color-secondary:    #888888;
+  --color-border:       #2A2A2A;
+  --color-fg-muted:     #888888;
+  --color-fg-subtle:    #555555;
+  --font-arabic:        "Neue Frutiger Arabic", "IBM Plex Sans Arabic", serif;
+  --texture-active:     none;
+}
+
+[data-context="oncamera-corporate"] {
+  --color-bg:          var(--color-primitive-oc-corp-neutral-lt);
+  --color-fg:          var(--color-primitive-oc-corp-base);
+  --color-emphasis:    var(--color-primitive-oc-corp-base);
+  --color-signal:      var(--color-primitive-oc-corp-accent);
+  --color-secondary:   var(--color-primitive-oc-corp-neutral-dk);
+  --texture-active:    none;
+  --chart-1: var(--color-primitive-oc-corp-base);
+  --chart-2: var(--color-primitive-oc-corp-accent);
+  --chart-3: var(--color-primitive-oc-corp-neutral-dk);
+  --chart-4: #A88B62;
+  --chart-5: #6F4F1F;
+}
+
+[data-context="oncamera-consumer"] {
+  --color-bg:          var(--color-primitive-teeth-white);
+  --color-fg:          var(--color-primitive-void);
+  --color-emphasis:    var(--color-primitive-oc-cons-primary);
+  --color-signal:      var(--color-primitive-oc-cons-secondary);
+  --color-secondary:   var(--color-primitive-oc-cons-tertiary);
+  --texture-active:    none;
+  --chart-1: var(--color-primitive-oc-cons-primary);
+  --chart-2: var(--color-primitive-oc-cons-secondary);
+  --chart-3: var(--color-primitive-oc-cons-tertiary);
+  --chart-4: var(--color-primitive-oc-cons-accent);
+  --chart-5: var(--color-primitive-void);
+}
+
+[data-context="oncamera-heritage"] {
+  --color-bg:          var(--color-primitive-oc-her-sand);
+  --color-fg:          var(--color-primitive-oc-her-ink);
+  --color-emphasis:    var(--color-primitive-oc-her-deep-red);
+  --color-signal:      var(--color-primitive-oc-her-ochre);
+  --color-secondary:   var(--color-primitive-oc-her-olive);
+  --texture-active:    var(--texture-paper);
+  --texture-active-opacity: var(--texture-opacity-subtle);
+  --texture-active-blend: var(--texture-blend-default);
+  --chart-1: var(--color-primitive-oc-her-deep-red);
+  --chart-2: var(--color-primitive-oc-her-ochre);
+  --chart-3: var(--color-primitive-oc-her-olive);
+  --chart-4: var(--color-primitive-oc-her-ink);
+  --chart-5: var(--color-primitive-oc-her-sand);
+}
+
+[data-context="house-print"] {
+  --color-bg:        var(--color-primitive-paper);
+  --color-fg:        var(--color-primitive-ink);
+  --color-emphasis:  var(--color-primitive-ink);
+  --color-signal:    var(--color-primitive-electric-green);
+  --color-secondary: var(--color-primitive-slate);
+  --texture-active:  none;
+}
+
+/* ════════════════════════════════════════════════════════════════════════ */
+/* MOTION-REDUCE FALLBACKS (a11y, non-negotiable)                            */
+/* ════════════════════════════════════════════════════════════════════════ */
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --motion-duration-instant:    0ms;
+    --motion-duration-quick:      0ms;
+    --motion-duration-default:    0ms;
+    --motion-duration-emphasis:   0ms;
+    --motion-duration-cinematic:  0ms;
+    --motion-duration-pull-back:  0ms;
+    --motion-mouth-shout:         0ms;
+    --motion-mouth-bite:          0ms;
+    --motion-mouth-cycle:         0ms;
+    --motion-mouth-bleed:         0ms;
+    --motion-mouth-trail:         0ms;
+    --motion-transition-pull-back: 0ms;
+    --motion-transition-bleed-in:  0ms;
+  }
+}
+
+/* ════════════════════════════════════════════════════════════════════════ */
+/* TYPESETTING HELPERS                                                       */
+/* ════════════════════════════════════════════════════════════════════════ */
+
+.ogz-en  { font-family: var(--font-latin); }
+.ogz-ar  { font-family: var(--font-arabic); direction: rtl; }
+.ogz-mono { font-family: var(--font-latin-mono); }
+
+.ogz-display { font-size: var(--font-size-display); line-height: var(--line-height-latin-tight); font-weight: var(--font-weight-black); letter-spacing: var(--tracking-display); }
+.ogz-h1      { font-size: var(--font-size-h1); line-height: var(--line-height-latin-snug); font-weight: var(--font-weight-bold); letter-spacing: var(--tracking-tight); }
+.ogz-h2      { font-size: var(--font-size-h2); line-height: 1.15; font-weight: var(--font-weight-bold); }
+.ogz-h3      { font-size: var(--font-size-h3); line-height: 1.2; font-weight: var(--font-weight-bold); }
+.ogz-body    { font-size: var(--font-size-body); line-height: var(--line-height-latin-normal); font-weight: var(--font-weight-regular); }
+.ogz-body-lg { font-size: var(--font-size-body-lg); line-height: var(--line-height-latin-normal); font-weight: var(--font-weight-regular); }
+.ogz-caption { font-size: var(--font-size-caption); line-height: 1.4; font-weight: var(--font-weight-regular); color: var(--color-fg-muted); }
+.ogz-caps    { text-transform: uppercase; letter-spacing: var(--tracking-caps); font-weight: var(--font-weight-medium); font-size: var(--font-size-caption); }
+
+.ogz-ar.ogz-display { line-height: var(--line-height-arabic-tight); }
+.ogz-ar.ogz-h1      { line-height: var(--line-height-arabic-snug); }
+.ogz-ar.ogz-body    { line-height: var(--line-height-arabic-normal); }
+
+/* The bilingual divider — diamond ◆ as structural punctuation */
+.ogz-bilingual-divider {
+  display: inline-block;
+  width: 0.5em;
+  height: 0.5em;
+  margin: 0 0.5em;
+  background: var(--color-emphasis);
+  transform: rotate(45deg);
+  vertical-align: middle;
+}
+
+/* The single-signal helper — use this class to deploy THE one signal of the artifact */
+.ogz-signal {
+  color: var(--color-signal);
+}
+
+.ogz-signal-bg {
+  background: var(--color-signal);
+  color: var(--color-primitive-paper);
+}
+
+/* Texture overlay — opt-in only via .ogz-texture class */
+.ogz-texture::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: var(--texture-active);
+  opacity: var(--texture-active-opacity, 0);
+  mix-blend-mode: var(--texture-active-blend, multiply);
+  pointer-events: none;
+}
+
+/* Focus states (a11y) */
+*:focus-visible {
+  outline: var(--a11y-focus-ring);
+  outline-offset: var(--a11y-focus-offset);
+}
